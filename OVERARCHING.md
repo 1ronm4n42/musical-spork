@@ -26,3 +26,6 @@ Sets off with new mission and healed friend.
 
 Thriller park  
 At admission line Nicklaus can be seen in distance everywhere while exploring. Gecko Harvests souls behind the scene.
+
+Funny names
+Papa squat
