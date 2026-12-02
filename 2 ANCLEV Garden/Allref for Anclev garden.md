@@ -15,6 +15,8 @@ Stone statue of a woman holding a puzzle. Clock on the chest 10 seconds.
 
 After they move from the purple zone they moved into the Artic Zone. Under the skeleton. Allow a sneak with success over 12. Not many people. Different outfits from the main military Base. The characters feel the compass' magic. pull by the tattoos. Nobody to see them. Indiana jones warning. If they are found they are questioned by the "Military" group
 
+Use Alex’s char to explain stuff in artic
+
 Desire compass isnt named. just points to zones.
 
 If they go to the TK zone they dont find any openings.
@@ -75,6 +77,8 @@ Any of the other points on the map are what they are.
 | If TK base already found points to Purple zone |                            |
 |                                                |                            |
 |                                                |                            |
+
+Mo looking for father/homeland. North (where he came from) southwest (Father at Thriller Park).  He is one to be saved.
 
 Intro the island as green and dense. The kind of place you'd worry about getting a tick if venturing too deep into. Two enormous skeletons are on opposite sides of the island. Once ship is anchored at sea crew is free to explore
 travels into the woods. 
