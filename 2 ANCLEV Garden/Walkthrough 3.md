@@ -22,6 +22,7 @@ Thri Kreen militia sent out again hauling "Treasure" From inside the Labratory.
 10
 Leave maybe
 
+Poop
 
 
 Little garden. See massive forest with tons of wildelife. Notice first the note that came with the logpose. Each island's stop time. Little garden is 1 year. Explore island for snail phone. Artic works underground base. Prison keeping fairies (Transmutation zone). Owlbear encounter. Dino. Once admin located he explains the island. Compass N.H. led here. Named desire compass. They secretly know it is the island N.H is supposed to be on. They might investigate the other magical zones. Artic lies and calls it government experiment. Magic zones and such. Once they dive deep enough they find Phone to call order eternal to Thriller park. Not much else to do so the skeletons come to life and wreck.
