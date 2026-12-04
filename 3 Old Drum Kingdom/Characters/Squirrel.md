@@ -14,7 +14,9 @@ The dental formula for this creature is 1.0.1.3/1.0.1.3*
 As is aid it has a tal it may be used for cleaning rain wind or snow
 to cool off, as a counterbalance, or a parachute.
 You think when this squirrel sits upright its tail folded up may obscure it's shape of a small mammal from predators.
-
+In early life one of these creatures may live in a nest and store nuts and other foraged items in a attempt to survive the wintertime. Later in life these are known to feed their older family. This creature might fall out of the nest and have a premature death.
+It may mate once every 3 to 6 months
+It may not be able to digest cellulose properly so it may rely on nuts to survive
 It skitters off before you can do anything.
 
 1/1 hp ac of 1. cannot speak.

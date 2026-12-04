@@ -65,18 +65,20 @@ Any of the other points on the map are what they are.
 | Potion of instant movement | 10 gp | Extra fast movement cover land at double speed for an hour                       | Bottle when picked up feels much lighter than it should be Grey |
 
 
-| Compass for basic directions                   | Where                      |
-| ---------------------------------------------- | -------------------------- |
-| Money/gold                                     | TK base Thriller park      |
-| adventure                                      | TK base Oil 7              |
-| Next island                                    | Points into TK base decide |
-| glory/better world                             | Points to TK base Arlong   |
-| Knowledge                                      | TK base ODK                |
-| Power                                          | TK base Oil 7              |
-| What are you looking for in the next island?   |                            |
-| If TK base already found points to Purple zone |                            |
-|                                                |                            |
-|                                                |                            |
+| Compass for basic directions                   | Where                              |
+| ---------------------------------------------- | ---------------------------------- |
+| Money/gold                                     | TK base Thriller park              |
+| adventure                                      | TK base Oil 7                      |
+| Next island                                    | Points into TK base decide         |
+| glory/better world                             | Points to TK base Arlong           |
+| Knowledge                                      | TK base ODK                        |
+| Power                                          | TK base Oil 7                      |
+| What are you looking for in the next island?   |                                    |
+| If TK base already found points to Purple zone |                                    |
+| Archaeological ruin                            | TK base thriller park technically. |
+|                                                |                                    |
+Jo archaeological ruin
+Liam money west
 
 Mo looking for father/homeland. North (where he came from) southwest (Father at Thriller Park).  He is one to be saved.
 
@@ -159,3 +161,6 @@ Two attacks gythaka or Chatkha
 Gythaka +3 reach 5ft 1d8+1 slashing + 1d4 poison
 Chatkha Ranged +4 range 30/120 1d6+2 slashing
 15 foot leap for 5 foot movement.
+
+Starting off drawl.
+Last time you all adventured over an island named 

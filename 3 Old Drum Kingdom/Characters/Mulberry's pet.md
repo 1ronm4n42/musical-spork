@@ -1,2 +1,2 @@
 Similar to a floret Situation. Kitsune hidden deep in the Dining hall.
-Next to their bowl is a backrooms like Maze. Except its cozy and carpeted. Inside an Iron cage is a humanoid sleeping peacefully. 
+Next to their bowl is a backrooms like Maze. Except its cozy and carpeted. Inside an Iron cage is a humanoid sleeping peacefully. The players can choose to explore this backrooms area. Humming lights and corridors

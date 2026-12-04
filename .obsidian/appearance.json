@@ -1,3 +1,5 @@
 {
-  "theme": "moonstone"
+  "theme": "obsidian",
+  "accentColor": "#ff7ae2",
+  "showRibbon": true
 }
