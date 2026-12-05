@@ -129,12 +129,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3 Old Drum Kingdom/Places/Mulberry home room descriptions and activities..md",
+                "file": "3 Old Drum Kingdom/Walkthrough 4.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Mulberry home room descriptions and activities."
+              "title": "Walkthrough 4"
             }
           }
         ],
@@ -339,7 +339,7 @@
             "state": {
               "type": "initiative-tracker-creature-view",
               "state": {
-                "creatureId": "ID_ca6a98db690b",
+                "creatureId": "ID_ea7a0968ebb8",
                 "creatureName": "Swarm of Spiders"
               },
               "icon": "initiative-tracker-creature-view",
@@ -368,8 +368,18 @@
   },
   "active": "d012493a8c66a844",
   "lastOpenFiles": [
-    "3 Old Drum Kingdom/Characters/Ari Mulberry.md",
+    "Not ready yet/7 FMI or HEX/Walkthrough 7.md",
+    "Not ready yet/7 FMI or HEX/Characters/Examiner.md",
+    "Not ready yet/7 FMI or HEX/Places/Fishman bathouse.md",
+    "2 ANCLEV Garden/Places/Illusion (1).md",
+    "Not ready yet/6 Thriller/Places/5 Piggy speedway.md",
+    "Not ready yet/6 Thriller/Places/8 Host club.md",
+    "OTHER/ideas/crazy plot puzzleesque thing.md",
+    "OTHER/ideas/Island ideas.md",
+    "OTHER/ideas/Cardboard and string rag doll.md",
+    "School DnD/12 3.md",
     "3 Old Drum Kingdom/Places/Mulberry home room descriptions and activities..md",
+    "3 Old Drum Kingdom/Characters/Ari Mulberry.md",
     "3 Old Drum Kingdom/Places/Doctorine house.md",
     "3 Old Drum Kingdom/Places/Blossom forest.md",
     "3 Old Drum Kingdom/Characters/Squirrel.md",
@@ -377,7 +387,6 @@
     "3 Old Drum Kingdom/Characters/Mulberry's pet.md",
     "3 Old Drum Kingdom/Characters/Chopper.md",
     "3 Old Drum Kingdom/Places/Wapol castle.md",
-    "School DnD/12 3.md",
     "School DnD/First session.md",
     "School DnD/Alex’s character.md",
     "2 ANCLEV Garden/Allref for Anclev garden.md",
@@ -386,15 +395,6 @@
     "School DnD",
     "2 ANCLEV Garden/Places/6 kreen artic encounter.md",
     "1 Loffinlot/characters/6 David Klein.md",
-    "Summaries.md",
-    "1 Loffinlot/places/Hendrickson's tower.md",
-    "1 Loffinlot/characters/7 Nicklaus Hendrickson.md",
-    "Universal notes..md",
-    "1 Loffinlot/places/Shipbuilding Hut.md",
-    "1 Loffinlot/characters/4 James Booker.md",
-    "1 Loffinlot/characters/3 Rolan Loffin.md",
-    "1 Loffinlot/characters/2 Amanda Rin.md",
-    "1 Loffinlot/characters/1 Old Man Earl.md",
     "Untitled.base",
     "Untitled.canvas",
     "Not ready yet/Another island",

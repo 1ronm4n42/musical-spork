@@ -75,4 +75,4 @@ Mulberry's supply of drugs
 Implantation of memories
 Truth serum
 Interrupting thought patterns ; Inability to cast spells.
-Taste editors
+Taste editors in foods. 
